@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Employee Training — Wealth Management Platform</title>
+  <style>
+    :root{
+      --bg:#f6f8fb; --card:#ffffff; --accent:#0b63d1; --muted:#6b7280; --maxw:980px;
+    }
+    html,body{height:100%;margin:0;font-family:Inter,Segoe UI,system-ui,Arial; background:var(--bg);color:#0f1724}
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+    header h1{font-size:20px;margin:0;color:var(--accent)}
+    header p{margin:0;color:var(--muted);font-size:13px}
+    nav{display:flex;gap:10px;flex-wrap:wrap}
+    nav a{font-size:13px;color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px}
+    nav a:hover{background:#eef4ff;color:var(--accent)}
+
+    /* Slide container */
+    .slides{scroll-snap-type:y mandatory;overflow-y:auto;height:78vh;border-radius:12px;padding:0}
+    .slide{scroll-snap-align:start;min-height:78vh;padding:48px 36px;box-sizing:border-box;display:flex;align-items:center}
+    .card{background:var(--card);border-radius:12px;box-shadow:0 6px 20px rgba(11,99,209,0.06);padding:28px;max-width:900px;margin:auto}
+
+    .title{display:flex;gap:16px;align-items:center}
+    .title h2{margin:0;font-size:22px;color:#0b2b4a}
+    .title p{margin:0;color:var(--muted);font-size:13px}
+
+    .content{margin-top:18px;color:#142230;line-height:1.6}
+    .cols{display:grid;grid-template-columns:1fr 320px;gap:20px;margin-top:18px}
+    .list{padding-left:18px}
+
+    footer{display:flex;justify-content:space-between;align-items:center;padding:12px 0;margin-top:10px;color:var(--muted);font-size:13px}
+
+    /* small screens */
+    @media (max-width:900px){.cols{grid-template-columns:1fr;}.slide{padding:28px 18px}.wrap{padding:12px}}
+
+    /* subtle animation */
+    .fade-up{opacity:0;transform:translateY(12px);animation:fadeIn 700ms ease forwards}
+    .delay-1{animation-delay:120ms}.delay-2{animation-delay:220ms}.delay-3{animation-delay:320ms}
+    @keyframes fadeIn{to{opacity:1;transform:none}}
+
+    /* quick action bar */
+    .action-bar{display:flex;gap:10px;margin-top:18px}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;border-radius:8px;border:0;cursor:pointer}
+    .btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(11,99,209,0.12)}
+
+    /* small helper */
+    .kpi{background:#fbfdff;border:1px solid #e6f0ff;padding:12px;border-radius:10px}
+    .muted{color:var(--muted)}
+
+    /* side note box */
+    .note{background:#fff8e6;border-left:4px solid #ffd873;padding:12px;border-radius:6px;margin-top:12px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>Wealth Platform — Employee Training</h1>
+        <p class="muted">Simple walkthrough for non-technical users • 10 sections • Corporate style</p>
+      </div>
+      <nav aria-label="Section links">
+        <a href="#intro">Intro</a>
+        <a href="#onboard">Onboarding</a>
+        <a href="#kyc">KYC</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#goals">Goals</a>
+        <a href="#recommend">Recommend</a>
+        <a href="#invest">Invest</a>
+        <a href="#track">Track</a>
+        <a href="#employee">Employee</a>
+        <a href="#support">Support</a>
+      </nav>
+    </header>
+
+    <div class="slides" tabindex="0">
+
+      <!-- 1 Intro -->
+      <section id="intro" class="slide">
+        <div class="card fade-up delay-1">
+          <div class="title">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" aria-hidden><circle cx="12" cy="12" r="10" stroke="#0b63d1" stroke-width="1.5"/><path d="M8 12h8" stroke="#0b63d1" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <div>
+              <h2>Welcome — What this platform does</h2>
+              <p class="muted">A quick, clear guide to register, invest and track your savings</p>
+            </div>
+          </div>
+
+          <div class="content">
+            <p>This platform helps you set financial goals, recommends how to invest based on your comfort with risk, and lets you invest easily (monthly or one-time). It also lets employees use employer contributions or payroll deductions when available.</p>
+            <div class="action-bar">
+              <button class="btn">Start practice</button>
+              <button class="btn ghost">Download summary</button>
+            </div>
+            <div class="note">Tip: This training is for employees and individual investors who are not technical — we keep steps simple and actionable.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2 Onboarding -->
+      <section id="onboard" class="slide">
+        <div class="card fade-up delay-2">
+          <div class="title">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><rect x="3" y="6" width="18" height="12" rx="2" stroke="#0b63d1" stroke-width="1.5"/></svg>
+            <div>
+              <h2>User Onboarding & Login</h2>
+              <p class="muted">How a new user registers and logs in</p>
+            </div>
+          </div>
+
+          <div class="content">
+            <p><strong>Steps for new users:</strong></p>
+            <ol class="list">
+              <li>Choose <em>Sign Up</em> and enter email or mobile + password.</li>
+              <li>Verify using an OTP sent to email or phone.</li>
+              <li>Complete basic profile — name, DOB, contact address.</li>
+            </ol>
+            <p class="muted">Returning users choose <em>Login</em> and enter credentials.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 KYC Verification -->
+      <section id="kyc" class="slide">
+        <div class="card fade-up delay-3">
+          <div class="title">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><path d="M12 2v6" stroke="#0b63d1" stroke-width="1.5"/><circle cx="12" cy="16" r="5" stroke="#0b63d1" stroke-width="1.5"/></svg>
+            <div>
+              <h2>KYC & Identity Check</h2>
+              <p class="muted">What documents and checks are required</p>
+            </div>
+          </div>
+
+          <div class="content">
+            <p>To comply with regulations and keep your account secure, the platform asks for identity and address checks. Common steps:</p>
+            <div class="cols">
+              <div>
+                <ul>
+                  <li><strong>PAN and Aadhaar</strong> for identity and tax records.</li>
+                  <li><strong>Address proof</strong> (utility bill or passport).</li>
+                  <li><strong>Bank details</strong> (account number & IFSC) to move money.</li>
+                  <li><strong>Photo ID</strong> and sometimes a short <em>video KYC</em>.</li>
+                </ul>
+                <p class="muted">These checks may take a short time and are done by trusted partners.</p>
+              </div>
+              <aside>
+                <div class="kpi">
+                  <strong>Documents checklist</strong>
+                  <div class="muted" style="margin-top:8px">PAN • Aadhaar • Address proof • Bank passbook • Photo ID</div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 Dashboard -->
+      <section id="dashboard" class="slide">
+        <div class="card fade-up">
+          <div class="title">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><path d="M3 12h18" stroke="#0b63d1" stroke-width="1.5"/></svg>
+            <div>
+              <h2>Dashboard Overview</h2>
+              <p class="muted">Your home screen after login</p>
+            </div>
+          </div>
+
+          <div class="content">
+            <p>Your dashboard keeps all important items in one place:</p>
+            <ul class="list">
+              <li><strong>My Portfolio:</strong> total value, holdings and asset split.</li>
+              <li><strong>Goals:</strong> progress toward retirement, house, or education goals.</li>
+              <li><strong>Performance:</strong> charts that show gains/losses over time.</li>
+              <li><strong>Recommended Actions:</strong> suggestions like rebalancing or increasing SIP.</li>
+            </ul>
+            <p class="muted">You will also see timely alerts such as "SIP executed" or "Goal: 80% achieved".</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5 Profile & Goals -->
+      <section id="goals" class="slide">
+        <div class="card fade-up">
+          <div class="title">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><path d="M12 3v18" stroke="#0b63d1" stroke-width="1.5"/></svg>
+            <div>
+              <h2>Profile Setup & Defining Goals</h2>
+              <p class="muted">Tell the system about what you want to achieve</p>
+            </div>
+          </div>
+
+          <div class="content">
+            <p>Important profile items:</p>
+            <ul class="list">
+              <li><strong>Employment status</strong> (relevant for employer plans).</li>
+              <li><strong>Investment horizon</strong> (how many years you plan to invest).</li>
+              <li><strong>Risk preferences</strong> (conservative, moderate, aggressive).</li>
+              <li><strong>Set goals</strong> (e.g., "Buy a house in 7 years") and desired amounts.</li>
+            </ul>
+            <div class="note">Tip: Be honest about your risk comfort — the recommendations depend on this answer.</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6 Recommendation Engine -->
+      <section id="recommend" class="slide">
+        <div class="card fade-up">
+          <div class="title">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><path d="M4 6h16v12H4z" stroke="#0b63d1" stroke-width="1.5"/></svg>
+            <div>
+              <h2>Portfolio Recommendation</h2>
+              <p class="muted">How the platform proposes an investment mix</p>
+            </div>
+          </div>
+
+          <div class="content">
+            <p>Based on your profile, the platform suggests a mix — for example:</p>
+            <ul class="list">
+              <li><strong>70% Equity</strong> (long-term growth)</li>
+              <li><strong>20% Debt</strong> (stability)</li>
+              <li><strong>10% Gold</strong> (diversification)</li>
+            </ul>
+            <p>You will see expected returns, risk band, fund suggestions and a "What-If" calculator to preview outcomes.</p>
+            <p class="muted">You can accept the proposal as-is or tweak the allocation (e.g., make it more conservative).</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 Investment Execution -->
+      <section id="invest" class="slide">
+        <div class="card fade-up">
+          <div class="title">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><path d="M6 12h12" stroke="#0b63d1" stroke-width="1.5"/></svg>
+            <div>
+              <h2>Investment Execution & SIPs</h2>
+              <p class="muted">How to start investing</p>
+            </div>
+          </div>
+
+          <div class="content">
+            <p>After accepting a portfolio:</p>
+            <ul class="list">
+              <li>Choose <strong>monthly SIP</strong> or <strong>lump-sum</strong> payment.</li>
+              <li>Link your bank for payments or set up payroll deduction (for employees).</li>
+              <li>Confirm orders — the system will process and allocate funds to selected mutual funds.</li>
+            </ul>
+            <p class="muted">You receive confirmations such as "SIP executed" and transaction receipts.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8 Tracking & Rebalance -->
+      <section id="track" class="slide">
+        <div class="card fade-up">
+          <div class="title">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="#0b63d1" stroke-width="1.2"/></svg>
+            <div>
+              <h2>Tracking Performance & Rebalancing</h2>
+              <p class="muted">Monitor progress and keep your plan on track</p>
+            </div>
+          </div>
+
+          <div class="content">
+            <p>Your portfolio screen shows:</p>
+            <ul class="list">
+              <li>Current holdings and their market value.</li>
+              <li>Asset allocation pie chart and % change.</li>
+              <li>Historical performance graphs.</li>
+            </ul>
+            <p>The platform can <strong>rebalance</strong> holdings to restore your target mix. For full automation, you may be asked to provide consent.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9 Employee / Employer features -->
+      <section id="employee" class="slide">
+        <div class="card fade-up">
+          <div class="title">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z" stroke="#0b63d1" stroke-width="1.2"/></svg>
+            <div>
+              <h2>Employee-specific Benefits</h2>
+              <p class="muted">Extra features when using the company plan</p>
+            </div>
+          </div>
+
+          <div class="content">
+            <ul class="list">
+              <li><strong>Employer match:</strong> company contributes a fixed amount or percent each month.</li>
+              <li><strong>Payroll deduction:</strong> invest directly from salary for convenience.</li>
+              <li><strong>Pre-built goals:</strong> retirement templates and tax calculators for employees.</li>
+            </ul>
+            <p class="muted">HR gets an admin view (aggregated & anonymised) to track participation and adjust employer rules.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10 Reports & Support -->
+      <section id="support" class="slide">
+        <div class="card fade-up">
+          <div class="title">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none"><path d="M3 12h18" stroke="#0b63d1" stroke-width="1.5"/></svg>
+            <div>
+              <h2>Reports, Learning & Support</h2>
+              <p class="muted">Where to get help and learn more</p>
+            </div>
+          </div>
+
+          <div class="content">
+            <p>Things you can access anytime:</p>
+            <ul class="list">
+              <li>Monthly or quarterly portfolio reports (download PDF).</li>
+              <li>Help chat or a FAQ knowledge base for common questions.</li>
+              <li>Learning center with short articles and videos on investing basics and taxes.</li>
+            </ul>
+            <p class="muted">If your life changes (job, income, family), retake the risk questionnaire and update goals — the platform will recommend adjustments.</p>
+
+            <footer>
+              <div>© Company Training • Wealth Platform</div>
+              <div class="muted">Prepared for non-technical employees — use this during onboarding sessions</div>
+            </footer>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+</body>
+</html>
